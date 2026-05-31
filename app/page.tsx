@@ -12,7 +12,6 @@ import {
   Route,
   Sparkles,
   Sprout,
-  Star,
   TreePine,
   Users,
   Wand2,
@@ -679,91 +678,6 @@ export default function HomePage() {
         </section>
 
         <section
-          id="voices"
-          className="relative bg-white px-4 py-24 sm:px-6 md:py-32"
-          aria-labelledby="voices-heading"
-        >
-          <div className="mx-auto max-w-7xl">
-            <Reveal className="mb-14 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
-              <div>
-                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.25em] text-teal-700">
-                  <Quote className="size-4" aria-hidden />
-                  Voix de la Ruche · 06
-                </span>
-                <h2
-                  id="voices-heading"
-                  className="mt-5 font-display text-4xl font-semibold leading-[1.05] tracking-tight text-slate-900 sm:text-5xl lg:text-6xl"
-                >
-                  Ils ont rejoint
-                  <br />
-                  <span className="italic text-teal-700">la première vague.</span>
-                </h2>
-              </div>
-              <div className="flex items-center gap-2 text-sm font-medium text-slate-600">
-                <span className="flex" aria-hidden>
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star
-                      key={i}
-                      className="size-4 fill-amber-400 text-amber-400"
-                    />
-                  ))}
-                </span>
-                4,9 / 5 — auprès des 412 premiers testeurs
-              </div>
-            </Reveal>
-
-            <div className="grid gap-6 md:grid-cols-3">
-              {[
-                {
-                  quote:
-                    "C'est la première fois que je sens qu'on respecte vraiment les hôtes que je visite. Mon itinéraire au Maroc a été pensé avec, pas pour, les Berbères du Haut-Atlas.",
-                  name: "Inès D.",
-                  role: "Voyageuse · Lyon",
-                  badge: "Pionnière",
-                },
-                {
-                  quote:
-                    "Hivey m'a proposé une route que je n'aurais jamais trouvée seule. Trois auberges familiales, un bus de nuit, et zéro greenwashing. Bluffant.",
-                  name: "Léo M.",
-                  role: "Photographe · Bordeaux",
-                  badge: "Beta · vague 02",
-                },
-                {
-                  quote:
-                    "En tant qu'hébergeur à Sidi Bou Saïd, je touche enfin la juste part. Et mes clients arrivent informés, respectueux, alignés. Tout change.",
-                  name: "Hassen B.",
-                  role: "Hôte certifié · Tunis",
-                  badge: "Label Ruche",
-                },
-              ].map((t, i) => (
-                <Reveal key={t.name} style={{ transitionDelay: `${i * 80}ms` }}>
-                  <figure className="flex h-full flex-col rounded-3xl border border-slate-200 bg-slate-50/40 p-7 transition hover:border-teal-300 hover:bg-white hover:shadow-xl hover:shadow-teal-900/5">
-                    <Quote
-                      className="size-7 text-teal-700/40"
-                      aria-hidden
-                    />
-                    <blockquote className="mt-5 grow text-base leading-relaxed text-slate-800">
-                      “{t.quote}”
-                    </blockquote>
-                    <figcaption className="mt-6 flex items-center justify-between gap-3 border-t border-slate-200 pt-5">
-                      <div>
-                        <p className="font-display text-base font-semibold text-slate-900">
-                          {t.name}
-                        </p>
-                        <p className="text-xs text-slate-500">{t.role}</p>
-                      </div>
-                      <span className="rounded-full bg-teal-50 px-3 py-1 text-[11px] font-semibold text-teal-700">
-                        {t.badge}
-                      </span>
-                    </figcaption>
-                  </figure>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section
           id="faq"
           className="relative bg-[#f6f4ee] px-4 py-24 sm:px-6 md:py-32"
           aria-labelledby="faq-heading"
@@ -909,11 +823,6 @@ export default function HomePage() {
                   Communauté
                 </p>
                 <ul className="mt-5 space-y-3 text-sm font-medium text-slate-700">
-                  <li>
-                    <a href="#voices" className="hover:text-teal-700">
-                      Voix de la Ruche
-                    </a>
-                  </li>
                   <li>
                     <a href="#impact" className="hover:text-teal-700">
                       Rapport d&apos;impact
